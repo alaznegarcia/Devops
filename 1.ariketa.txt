@@ -1,1 +1,3 @@
-hau 1.ariketa da
+hau 1.ariketa da, testu hau berria da
+
+
